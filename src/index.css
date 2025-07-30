@@ -17,37 +17,35 @@ All colors MUST be HSL.
     --popover: 0 0% 100%;
     --popover-foreground: 210 24% 16%;
 
-    --primary: 176 78% 45%;
+    --primary: 180 80% 45%;
     --primary-foreground: 0 0% 100%;
 
-    --secondary: 39 77% 83%;
-    --secondary-foreground: 210 24% 16%;
+    --secondary: 120 60% 50%;
+    --secondary-foreground: 0 0% 100%;
 
-    --muted: 43 100% 96%;
+    --muted: 0 0% 96%;
     --muted-foreground: 210 16% 46%;
 
-    --accent: 176 78% 92%;
-    --accent-foreground: 176 78% 25%;
+    --accent: 320 80% 60%;
+    --accent-foreground: 0 0% 100%;
 
     --destructive: 0 84.2% 60.2%;
     --destructive-foreground: 0 0% 100%;
 
-    --border: 176 30% 88%;
-    --input: 176 30% 94%;
-    --ring: 176 78% 45%;
+    --border: 200 20% 88%;
+    --input: 200 20% 94%;
+    --ring: 180 80% 45%;
 
-    /* Coastal theme colors */
-    --turquoise: 176 78% 45%;
-    --turquoise-light: 176 78% 92%;
-    --sand: 39 77% 83%;
-    --sand-light: 43 100% 96%;
-    --ocean-deep: 176 78% 25%;
-    --coral: 12 88% 68%;
+    /* Logo-inspired colors */
+    --cleaning-blue: 180 80% 45%;
+    --cleaning-green: 120 60% 50%;
+    --cleaning-pink: 320 80% 60%;
+    --cleaning-light: 0 0% 98%;
     
     /* Gradients */
-    --gradient-ocean: linear-gradient(135deg, hsl(176 78% 45%), hsl(176 78% 60%));
-    --gradient-sunset: linear-gradient(135deg, hsl(12 88% 68%), hsl(39 77% 83%));
-    --gradient-coastal: linear-gradient(180deg, hsl(176 78% 92%), hsl(0 0% 100%));
+    --gradient-cleaning: linear-gradient(135deg, hsl(180 80% 45%), hsl(120 60% 50%));
+    --gradient-bubble: linear-gradient(135deg, hsl(320 80% 60%), hsl(180 80% 45%));
+    --gradient-fresh: linear-gradient(180deg, hsl(0 0% 98%), hsl(180 80% 95%));
 
     --radius: 0.5rem;
 

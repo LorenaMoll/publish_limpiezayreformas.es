@@ -9,9 +9,7 @@ const Navigation = () => {
 
   const navigation = [
     { name: "Inicio", href: "/" },
-    { name: "Sobre Lorena", href: "/about" },
     { name: "Servicios", href: "/services" },
-    { name: "Testimonios", href: "/testimonials" },
     { name: "Contacto", href: "/contact" },
   ];
 
@@ -25,8 +23,12 @@ const Navigation = () => {
     <nav className="bg-background/95 backdrop-blur-sm border-b border-border sticky top-0 z-50">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-16">
-          <Link to="/" className="flex items-center space-x-2">
-            <Sparkles className="h-8 w-8 text-primary" />
+          <Link to="/" className="flex items-center space-x-3">
+            <img 
+              src="/lovable-uploads/0d618929-8093-473c-b032-11531b9b281b.png" 
+              alt="Limpiezas Lorena Logo" 
+              className="h-10 w-10"
+            />
             <span className="text-xl font-bold text-primary">Limpiezas Lorena</span>
           </Link>
 
