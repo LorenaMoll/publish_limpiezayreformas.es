@@ -22,9 +22,12 @@ const HomePage = () => {
         
         <div className="relative z-10 text-center py-20 px-4 max-w-6xl mx-auto animate-fade-in">
           <div className="mb-12">
-            <h1 className="font-display text-6xl md:text-8xl font-bold text-foreground mb-8 leading-tight drop-shadow-sm">
-              Lorena Moll Borrego
+            <h1 className="font-display text-5xl md:text-6xl font-bold text-foreground mb-8 leading-tight drop-shadow-sm">
+              Limpiezas Profesionales
             </h1>
+            <h2 className="font-display text-3xl md:text-4xl font-light text-primary mb-6">
+              Ciutadella
+            </h2>
             <div className="w-32 h-1.5 bg-gradient-turquoise mx-auto mb-10 rounded-full shadow-lg"></div>
             <p className="text-2xl md:text-3xl text-foreground/90 mb-6 font-light">
               Limpieza y Mantenimiento Profesional
