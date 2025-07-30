@@ -8,44 +8,38 @@ All colors MUST be HSL.
 
 @layer base {
   :root {
-    --background: 0 0% 99%;
-    --foreground: 210 24% 16%;
+    --background: 0 0% 100%;
+    --foreground: 210 15% 25%;
 
     --card: 0 0% 100%;
-    --card-foreground: 210 24% 16%;
+    --card-foreground: 210 15% 25%;
 
     --popover: 0 0% 100%;
-    --popover-foreground: 210 24% 16%;
+    --popover-foreground: 210 15% 25%;
 
-    --primary: 180 80% 45%;
-    --primary-foreground: 0 0% 100%;
+    --primary: 180 50% 70%;
+    --primary-foreground: 210 15% 25%;
 
-    --secondary: 120 60% 50%;
-    --secondary-foreground: 0 0% 100%;
+    --secondary: 25 25% 85%;
+    --secondary-foreground: 210 15% 25%;
 
-    --muted: 0 0% 96%;
-    --muted-foreground: 210 16% 46%;
+    --muted: 0 0% 98%;
+    --muted-foreground: 210 10% 50%;
 
-    --accent: 320 80% 60%;
-    --accent-foreground: 0 0% 100%;
+    --accent: 180 50% 70%;
+    --accent-foreground: 210 15% 25%;
 
     --destructive: 0 84.2% 60.2%;
     --destructive-foreground: 0 0% 100%;
 
-    --border: 200 20% 88%;
-    --input: 200 20% 94%;
-    --ring: 180 80% 45%;
+    --border: 200 20% 90%;
+    --input: 200 20% 96%;
+    --ring: 180 50% 70%;
 
-    /* Logo-inspired colors */
-    --cleaning-blue: 180 80% 45%;
-    --cleaning-green: 120 60% 50%;
-    --cleaning-pink: 320 80% 60%;
-    --cleaning-light: 0 0% 98%;
-    
-    /* Gradients */
-    --gradient-cleaning: linear-gradient(135deg, hsl(180 80% 45%), hsl(120 60% 50%));
-    --gradient-bubble: linear-gradient(135deg, hsl(320 80% 60%), hsl(180 80% 45%));
-    --gradient-fresh: linear-gradient(180deg, hsl(0 0% 98%), hsl(180 80% 95%));
+    /* Minimalist colors */
+    --turquoise-light: 180 50% 70%;
+    --sand-light: 25 25% 85%;
+    --white-pure: 0 0% 100%;
 
     --radius: 0.5rem;
 
