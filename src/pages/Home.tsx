@@ -21,9 +21,17 @@ const HomePage = () => {
         <div className="absolute inset-0 bg-gradient-to-t from-primary/10 via-transparent to-transparent"></div>
         
         <div className="relative z-10 text-center py-20 px-4 max-w-6xl mx-auto animate-fade-in">
+          {/* Logo */}
+          <div className="mb-8">
+            <img 
+              src="/lovable-uploads/26d2edcf-25f3-4433-9d7f-56d3eb1b5ce7.png" 
+              alt="Lorena Moll Cleaning Services Logo" 
+              className="w-24 h-24 md:w-32 md:h-32 mx-auto drop-shadow-lg"
+            />
+          </div>
           <div className="mb-12">
             <h1 className="font-display text-6xl md:text-8xl font-bold text-foreground mb-8 leading-tight drop-shadow-sm">
-              Lorena Moll Borrego
+              Lorena Moll
             </h1>
             <div className="w-32 h-1.5 bg-gradient-turquoise mx-auto mb-10 rounded-full shadow-lg"></div>
             <p className="text-2xl md:text-3xl text-foreground/90 mb-6 font-light">
@@ -99,7 +107,7 @@ const HomePage = () => {
               <div className="w-20 h-20 bg-gradient-to-br from-secondary/20 to-secondary/10 rounded-3xl flex items-center justify-center mx-auto mb-6">
                 <Users className="h-10 w-10 text-secondary" />
               </div>
-              <h3 className="text-2xl font-display font-semibold mb-4">Áreas Comunitarias</h3>
+              <h3 className="text-2xl font-display font-semibold mb-4">Comunidades de vecinos</h3>
               <p className="text-muted-foreground text-lg leading-relaxed">Escaleras, zonas comunes y mantenimiento de edificios</p>
             </div>
             
