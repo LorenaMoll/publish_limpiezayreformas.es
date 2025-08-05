@@ -1,111 +1,207 @@
-import { MessageCircle } from "lucide-react";
+import { MessageCircle, Sparkles, CheckCircle, Clock, Building2, Home, Users } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import cleaningHeroBg from "@/assets/cleaning-hero-bg.jpg";
 
 const HomePage = () => {
   const whatsappUrl = "https://wa.me/+34123456789?text=Hola%20Lorena,%20necesito%20servicios%20de%20limpieza%20profesional.%20¿Podrías%20proporcionarme%20más%20información?";
 
   return (
-    <div className="min-h-screen bg-white">
-      {/* Header */}
-      <header className="text-center py-16 px-4">
-        <h1 className="text-4xl md:text-5xl font-light text-foreground mb-4">
-          Lorena Moll Borrego
-        </h1>
-        <p className="text-lg text-muted-foreground mb-8 max-w-2xl mx-auto">
-          Cleaning and maintenance in Ciutadella de Menorca and nearby areas
-        </p>
+    <div className="min-h-screen bg-background">
+      {/* Hero Section with Background */}
+      <section 
+        className="relative min-h-screen flex items-center justify-center overflow-hidden"
+        style={{
+          backgroundImage: `url(${cleaningHeroBg})`,
+          backgroundSize: 'cover',
+          backgroundPosition: 'center',
+          backgroundAttachment: 'fixed'
+        }}
+      >
+        <div className="absolute inset-0 bg-gradient-to-br from-white/95 via-white/90 to-turquoise/20"></div>
+        <div className="absolute inset-0 bg-gradient-to-t from-primary/10 via-transparent to-transparent"></div>
         
-        {/* Subheading */}
-        <div className="text-sm text-muted-foreground font-medium tracking-wider">
-          Offices • Communities • Private homes
-        </div>
-      </header>
+        <div className="relative z-10 text-center py-20 px-4 max-w-6xl mx-auto animate-fade-in">
+          <div className="mb-12">
+            <h1 className="font-display text-6xl md:text-8xl font-bold text-foreground mb-8 leading-tight drop-shadow-sm">
+              Lorena Moll Borrego
+            </h1>
+            <div className="w-32 h-1.5 bg-gradient-turquoise mx-auto mb-10 rounded-full shadow-lg"></div>
+            <p className="text-2xl md:text-3xl text-foreground/90 mb-6 font-light">
+              Limpieza y Mantenimiento Profesional
+            </p>
+            <p className="text-xl md:text-2xl text-muted-foreground mb-8">
+              en Ciutadella de Menorca y alrededores
+            </p>
+          </div>
+          
+          {/* Subtitle Tags */}
+          <div className="flex flex-wrap justify-center gap-6 text-lg font-medium mb-16">
+            <span className="bg-white/80 backdrop-blur-sm text-primary px-6 py-3 rounded-full shadow-lg border border-primary/20">
+              Oficinas
+            </span>
+            <span className="bg-white/80 backdrop-blur-sm text-secondary px-6 py-3 rounded-full shadow-lg border border-secondary/20">
+              Comunidades
+            </span>
+            <span className="bg-white/80 backdrop-blur-sm text-accent px-6 py-3 rounded-full shadow-lg border border-accent/20">
+              Hogares Privados
+            </span>
+          </div>
 
-      {/* Main CTA Section */}
-      <section className="py-16 px-4 bg-muted/30">
-        <div className="max-w-md mx-auto text-center">
-          <h2 className="text-2xl font-medium text-foreground mb-4">
-            Need professional cleaning?
-          </h2>
-          <p className="text-muted-foreground mb-8">
-            Message me directly on WhatsApp:
-          </p>
-          
-          <Button 
-            size="lg" 
-            className="bg-green-500 hover:bg-green-600 text-white mb-4 w-full"
-            asChild
-          >
-            <a
-              href={whatsappUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="flex items-center justify-center gap-3"
+          {/* Main Call-to-Action */}
+          <div className="bg-white/90 backdrop-blur-md rounded-3xl p-12 mb-20 shadow-2xl border border-white/50 max-w-2xl mx-auto">
+            <Sparkles className="h-10 w-10 text-primary mx-auto mb-6" />
+            <h2 className="text-3xl font-display font-semibold mb-6">¿Necesitas limpieza profesional?</h2>
+            <p className="text-xl mb-10 text-muted-foreground">
+              Envíame un mensaje directo por WhatsApp y hablemos de tus necesidades
+            </p>
+            <Button 
+              size="lg" 
+              className="bg-green-500 hover:bg-green-600 text-white text-xl px-12 py-8 mb-6 rounded-2xl shadow-xl hover:shadow-2xl transition-all duration-300 animate-float"
+              asChild
             >
-              <MessageCircle className="h-5 w-5" />
-              Send WhatsApp Message
-            </a>
-          </Button>
-          
-          <p className="text-sm text-muted-foreground italic">
-            (Click and let's talk!)
-          </p>
+              <a
+                href={whatsappUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center gap-4"
+              >
+                <MessageCircle className="h-7 w-7" />
+                Enviar Mensaje WhatsApp
+              </a>
+            </Button>
+            <p className="text-sm text-muted-foreground italic">¡Haz clic y hablemos!</p>
+          </div>
         </div>
       </section>
 
       {/* Services */}
-      <section className="py-16 px-4">
-        <div className="max-w-2xl mx-auto">
-          <h3 className="text-xl font-medium text-foreground mb-8 text-center">
-            Services
-          </h3>
+      <section className="py-24 px-4 max-w-6xl mx-auto relative">
+        <div className="absolute inset-0 bg-gradient-to-r from-turquoise/5 to-sand/5 rounded-3xl"></div>
+        <div className="relative">
+          <div className="text-center mb-20">
+            <h2 className="font-display text-4xl md:text-5xl font-semibold mb-6">Servicios</h2>
+            <div className="w-20 h-1.5 bg-gradient-turquoise mx-auto rounded-full mb-6"></div>
+            <p className="text-xl text-muted-foreground max-w-2xl mx-auto">
+              Soluciones de limpieza profesional adaptadas a tus necesidades
+            </p>
+          </div>
           
-          <ul className="space-y-4 text-muted-foreground">
-            <li className="flex items-start gap-3">
-              <span className="w-1.5 h-1.5 bg-primary rounded-full mt-2 flex-shrink-0"></span>
-              Office and business cleaning
-            </li>
-            <li className="flex items-start gap-3">
-              <span className="w-1.5 h-1.5 bg-primary rounded-full mt-2 flex-shrink-0"></span>
-              Community maintenance
-            </li>
-            <li className="flex items-start gap-3">
-              <span className="w-1.5 h-1.5 bg-primary rounded-full mt-2 flex-shrink-0"></span>
-              Regular or vacation home cleaning
-            </li>
-          </ul>
+          <div className="grid md:grid-cols-3 gap-10 mb-20">
+            <div className="text-center p-10 rounded-3xl bg-white shadow-xl border border-border/20 hover:shadow-2xl transition-all duration-500 hover:-translate-y-2">
+              <div className="w-20 h-20 bg-gradient-to-br from-primary/20 to-primary/10 rounded-3xl flex items-center justify-center mx-auto mb-6">
+                <Building2 className="h-10 w-10 text-primary" />
+              </div>
+              <h3 className="text-2xl font-display font-semibold mb-4">Oficinas y Comercios</h3>
+              <p className="text-muted-foreground text-lg leading-relaxed">Limpieza profesional para espacios de trabajo y áreas comerciales</p>
+            </div>
+            
+            <div className="text-center p-10 rounded-3xl bg-white shadow-xl border border-border/20 hover:shadow-2xl transition-all duration-500 hover:-translate-y-2">
+              <div className="w-20 h-20 bg-gradient-to-br from-secondary/20 to-secondary/10 rounded-3xl flex items-center justify-center mx-auto mb-6">
+                <Users className="h-10 w-10 text-secondary" />
+              </div>
+              <h3 className="text-2xl font-display font-semibold mb-4">Áreas Comunitarias</h3>
+              <p className="text-muted-foreground text-lg leading-relaxed">Escaleras, zonas comunes y mantenimiento de edificios</p>
+            </div>
+            
+            <div className="text-center p-10 rounded-3xl bg-white shadow-xl border border-border/20 hover:shadow-2xl transition-all duration-500 hover:-translate-y-2">
+              <div className="w-20 h-20 bg-gradient-to-br from-accent/20 to-accent/10 rounded-3xl flex items-center justify-center mx-auto mb-6">
+                <Home className="h-10 w-10 text-accent" />
+              </div>
+              <h3 className="text-2xl font-display font-semibold mb-4">Hogares Privados</h3>
+              <p className="text-muted-foreground text-lg leading-relaxed">Servicios de limpieza regular o puntual para residencias</p>
+            </div>
+          </div>
+
+          {/* WhatsApp Button */}
+          <div className="text-center">
+            <Button 
+              size="lg" 
+              className="bg-green-500 hover:bg-green-600 text-white px-10 py-6 rounded-2xl shadow-xl hover:shadow-2xl transition-all duration-300 text-lg"
+              asChild
+            >
+              <a
+                href={whatsappUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center gap-3"
+              >
+                <MessageCircle className="h-6 w-6" />
+                Contactar por WhatsApp
+              </a>
+            </Button>
+          </div>
         </div>
       </section>
 
       {/* Benefits */}
-      <section className="py-16 px-4 bg-muted/30">
-        <div className="max-w-2xl mx-auto">
-          <h3 className="text-xl font-medium text-foreground mb-8 text-center">
-            Benefits for regular clients
-          </h3>
+      <section className="py-24 px-4 bg-gradient-to-br from-sand/10 via-turquoise/5 to-primary/5">
+        <div className="max-w-6xl mx-auto">
+          <div className="text-center mb-20">
+            <h2 className="font-display text-4xl md:text-5xl font-semibold mb-6">Ventajas para Clientes Regulares</h2>
+            <div className="w-20 h-1.5 bg-gradient-sand mx-auto rounded-full mb-6"></div>
+            <p className="text-xl text-muted-foreground max-w-2xl mx-auto">
+              Beneficios exclusivos para quienes confían en nuestro servicio continuo
+            </p>
+          </div>
           
-          <ul className="space-y-4 text-muted-foreground">
-            <li className="flex items-start gap-3">
-              <span className="w-1.5 h-1.5 bg-secondary rounded-full mt-2 flex-shrink-0"></span>
-              Monthly invoicing
-            </li>
-            <li className="flex items-start gap-3">
-              <span className="w-1.5 h-1.5 bg-secondary rounded-full mt-2 flex-shrink-0"></span>
-              Recurring service
-            </li>
-            <li className="flex items-start gap-3">
-              <span className="w-1.5 h-1.5 bg-secondary rounded-full mt-2 flex-shrink-0"></span>
-              Fixed weekly booking
-            </li>
-          </ul>
+          <div className="grid md:grid-cols-3 gap-10 mb-20">
+            <div className="text-center p-10 rounded-3xl bg-white shadow-xl border border-border/20 hover:shadow-2xl transition-all duration-500">
+              <div className="w-20 h-20 bg-gradient-to-br from-secondary/20 to-secondary/10 rounded-3xl flex items-center justify-center mx-auto mb-6">
+                <Clock className="h-10 w-10 text-secondary" />
+              </div>
+              <h3 className="text-2xl font-display font-semibold mb-4">Facturación Mensual</h3>
+              <p className="text-muted-foreground text-lg leading-relaxed">Sistema de facturación conveniente para tu contabilidad empresarial</p>
+            </div>
+            
+            <div className="text-center p-10 rounded-3xl bg-white shadow-xl border border-border/20 hover:shadow-2xl transition-all duration-500">
+              <div className="w-20 h-20 bg-gradient-to-br from-primary/20 to-primary/10 rounded-3xl flex items-center justify-center mx-auto mb-6">
+                <CheckCircle className="h-10 w-10 text-primary" />
+              </div>
+              <h3 className="text-2xl font-display font-semibold mb-4">Servicio Recurrente</h3>
+              <p className="text-muted-foreground text-lg leading-relaxed">Calidad consistente con limpieza programada regularmente</p>
+            </div>
+            
+            <div className="text-center p-10 rounded-3xl bg-white shadow-xl border border-border/20 hover:shadow-2xl transition-all duration-500">
+              <div className="w-20 h-20 bg-gradient-to-br from-accent/20 to-accent/10 rounded-3xl flex items-center justify-center mx-auto mb-6">
+                <Sparkles className="h-10 w-10 text-accent" />
+              </div>
+              <h3 className="text-2xl font-display font-semibold mb-4">Horario Fijo</h3>
+              <p className="text-muted-foreground text-lg leading-relaxed">Citas semanales confiables que se adaptan a tu rutina</p>
+            </div>
+          </div>
+
+          {/* Final WhatsApp Button */}
+          <div className="text-center">
+            <Button 
+              size="lg" 
+              className="bg-green-500 hover:bg-green-600 text-white px-12 py-6 rounded-2xl shadow-xl hover:shadow-2xl transition-all duration-300 text-xl"
+              asChild
+            >
+              <a
+                href={whatsappUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center gap-3"
+              >
+                <MessageCircle className="h-6 w-6" />
+                Comenzar Hoy
+              </a>
+            </Button>
+          </div>
         </div>
       </section>
 
       {/* Footer */}
-      <footer className="py-12 px-4 text-center">
-        <p className="text-sm text-muted-foreground">
-          Professional and trustworthy service in Ciutadella de Menorca and surrounding areas.
-        </p>
+      <footer className="py-20 px-4 text-center bg-gradient-to-r from-foreground/5 to-muted/50">
+        <div className="max-w-4xl mx-auto">
+          <h3 className="text-2xl font-display font-semibold text-foreground mb-4">
+            Servicio profesional y confiable
+          </h3>
+          <p className="text-lg text-muted-foreground">
+            en Ciutadella de Menorca y zonas cercanas
+          </p>
+          <div className="w-16 h-1 bg-gradient-turquoise mx-auto mt-6 rounded-full"></div>
+        </div>
       </footer>
     </div>
   );
