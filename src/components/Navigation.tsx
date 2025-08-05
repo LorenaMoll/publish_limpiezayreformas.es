@@ -9,14 +9,10 @@ const Navigation = () => {
 
   const navigation = [
     { name: "Inicio", href: "/" },
-    { name: "Servicios", href: "/services" },
-    { name: "Contacto", href: "/contact" },
   ];
 
   const isActive = (href: string) => {
-    if (href === "/" && location.pathname === "/") return true;
-    if (href !== "/" && location.pathname.startsWith(href)) return true;
-    return false;
+    return location.pathname === href;
   };
 
   return (
@@ -25,11 +21,11 @@ const Navigation = () => {
         <div className="flex justify-between items-center h-16">
           <Link to="/" className="flex items-center space-x-3">
             <img 
-              src="/lovable-uploads/0d618929-8093-473c-b032-11531b9b281b.png" 
-              alt="Limpiezas Lorena Logo" 
+              src="/lovable-uploads/26d2edcf-25f3-4433-9d7f-56d3eb1b5ce7.png" 
+              alt="Lorena Moll Cleaning Services Logo" 
               className="h-10 w-10"
             />
-            <span className="text-xl font-bold text-primary">Limpiezas Lorena</span>
+            <span className="text-xl font-bold text-primary">Lorena Moll</span>
           </Link>
 
           {/* Desktop navigation */}
@@ -49,7 +45,7 @@ const Navigation = () => {
             ))}
             <Button variant="default" size="sm" asChild>
               <a
-                href="https://wa.me/+34123456789?text=Hola,%20me%20gustaría%20solicitar%20información%20sobre%20sus%20servicios%20de%20limpieza"
+                href="https://wa.me/+34647293851?text=Hola%20Lorena,%20necesito%20servicios%20de%20limpieza%20profesional.%20¿Podrías%20proporcionarme%20más%20información?"
                 target="_blank"
                 rel="noopener noreferrer"
               >
@@ -91,7 +87,7 @@ const Navigation = () => {
               <div className="px-3 py-2">
                 <Button variant="default" size="sm" className="w-full" asChild>
                   <a
-                    href="https://wa.me/+34123456789?text=Hola,%20me%20gustaría%20solicitar%20información%20sobre%20sus%20servicios%20de%20limpieza"
+                    href="https://wa.me/+34647293851?text=Hola%20Lorena,%20necesito%20servicios%20de%20limpieza%20profesional.%20¿Podrías%20proporcionarme%20más%20información?"
                     target="_blank"
                     rel="noopener noreferrer"
                   >

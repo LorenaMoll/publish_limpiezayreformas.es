@@ -3,7 +3,7 @@ import { Button } from "@/components/ui/button";
 import cleaningHeroBg from "@/assets/cleaning-hero-bg.jpg";
 
 const HomePage = () => {
-  const whatsappUrl = "https://wa.me/+34123456789?text=Hola%20Lorena,%20necesito%20servicios%20de%20limpieza%20profesional.%20¿Podrías%20proporcionarme%20más%20información?";
+  const whatsappUrl = "https://wa.me/+34647293851?text=Hola%20Lorena,%20necesito%20servicios%20de%20limpieza%20profesional.%20¿Podrías%20proporcionarme%20más%20información?";
 
   return (
     <div className="min-h-screen bg-background">
@@ -198,19 +198,6 @@ const HomePage = () => {
           </div>
         </div>
       </section>
-
-      {/* Footer */}
-      <footer className="py-20 px-4 text-center bg-gradient-to-r from-foreground/5 to-muted/50">
-        <div className="max-w-4xl mx-auto">
-          <h3 className="text-2xl font-display font-semibold text-foreground mb-4">
-            Servicio profesional y confiable
-          </h3>
-          <p className="text-lg text-muted-foreground">
-            en Ciutadella de Menorca y zonas cercanas
-          </p>
-          <div className="w-16 h-1 bg-gradient-turquoise mx-auto mt-6 rounded-full"></div>
-        </div>
-      </footer>
     </div>
   );
 };
