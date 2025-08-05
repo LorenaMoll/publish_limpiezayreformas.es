@@ -21,18 +21,17 @@ const HomePage = () => {
         <div className="absolute inset-0 bg-gradient-to-t from-primary/10 via-transparent to-transparent"></div>
         
         <div className="relative z-10 text-center py-20 px-4 max-w-6xl mx-auto animate-fade-in">
-          {/* Logo */}
-          <div className="mb-8">
-            <img 
-              src="/lovable-uploads/26d2edcf-25f3-4433-9d7f-56d3eb1b5ce7.png" 
-              alt="Lorena Moll Cleaning Services Logo" 
-              className="w-24 h-24 md:w-32 md:h-32 mx-auto drop-shadow-lg"
-            />
-          </div>
           <div className="mb-12">
-            <h1 className="font-display text-6xl md:text-8xl font-bold text-foreground mb-8 leading-tight drop-shadow-sm">
-              Lorena Moll
-            </h1>
+            <div className="flex flex-col md:flex-row items-center justify-center gap-8 mb-8">
+              <h1 className="font-display text-6xl md:text-8xl font-bold text-foreground leading-tight drop-shadow-sm">
+                Lorena Moll
+              </h1>
+              <img 
+                src="/lovable-uploads/26d2edcf-25f3-4433-9d7f-56d3eb1b5ce7.png" 
+                alt="Lorena Moll Cleaning Services Logo" 
+                className="w-20 h-20 md:w-24 md:h-24 object-contain drop-shadow-lg flex-shrink-0"
+              />
+            </div>
             <div className="w-32 h-1.5 bg-gradient-turquoise mx-auto mb-10 rounded-full shadow-lg"></div>
             <p className="text-2xl md:text-3xl text-foreground/90 mb-6 font-light">
               Limpieza y Mantenimiento Profesional
@@ -83,7 +82,7 @@ const HomePage = () => {
       </section>
 
       {/* Services */}
-      <section className="py-24 px-4 max-w-6xl mx-auto relative">
+      <section id="servicios" className="py-24 px-4 max-w-6xl mx-auto relative">
         <div className="absolute inset-0 bg-gradient-to-r from-turquoise/5 to-sand/5 rounded-3xl"></div>
         <div className="relative">
           <div className="text-center mb-20">
@@ -142,7 +141,7 @@ const HomePage = () => {
       </section>
 
       {/* Benefits */}
-      <section className="py-24 px-4 bg-gradient-to-br from-sand/10 via-turquoise/5 to-primary/5">
+      <section id="ventajas" className="py-24 px-4 bg-gradient-to-br from-sand/10 via-turquoise/5 to-primary/5">
         <div className="max-w-6xl mx-auto">
           <div className="text-center mb-20">
             <h2 className="font-display text-4xl md:text-5xl font-semibold mb-6">Ventajas para Clientes Regulares</h2>

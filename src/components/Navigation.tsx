@@ -9,10 +9,22 @@ const Navigation = () => {
 
   const navigation = [
     { name: "Inicio", href: "/" },
+    { name: "Servicios", href: "#servicios" },
+    { name: "Ventajas", href: "#ventajas" },
   ];
 
   const isActive = (href: string) => {
-    return location.pathname === href;
+    if (href === "/") return location.pathname === "/";
+    return false;
+  };
+
+  const handleNavClick = (href: string) => {
+    if (href.startsWith("#")) {
+      const element = document.querySelector(href);
+      if (element) {
+        element.scrollIntoView({ behavior: "smooth" });
+      }
+    }
   };
 
   return (
@@ -23,7 +35,7 @@ const Navigation = () => {
             <img 
               src="/lovable-uploads/26d2edcf-25f3-4433-9d7f-56d3eb1b5ce7.png" 
               alt="Lorena Moll Cleaning Services Logo" 
-              className="h-10 w-10"
+              className="h-8 w-8 object-contain"
             />
             <span className="text-xl font-bold text-primary">Lorena Moll</span>
           </Link>
@@ -31,17 +43,27 @@ const Navigation = () => {
           {/* Desktop navigation */}
           <div className="hidden md:flex items-center space-x-8">
             {navigation.map((item) => (
-              <Link
-                key={item.name}
-                to={item.href}
-                className={`text-sm font-medium transition-colors hover:text-primary ${
-                  isActive(item.href)
-                    ? "text-primary border-b-2 border-primary"
-                    : "text-foreground"
-                }`}
-              >
-                {item.name}
-              </Link>
+              item.href.startsWith("#") ? (
+                <button
+                  key={item.name}
+                  onClick={() => handleNavClick(item.href)}
+                  className="text-sm font-medium transition-colors hover:text-primary text-foreground"
+                >
+                  {item.name}
+                </button>
+              ) : (
+                <Link
+                  key={item.name}
+                  to={item.href}
+                  className={`text-sm font-medium transition-colors hover:text-primary ${
+                    isActive(item.href)
+                      ? "text-primary border-b-2 border-primary"
+                      : "text-foreground"
+                  }`}
+                >
+                  {item.name}
+                </Link>
+              )
             ))}
             <Button variant="default" size="sm" asChild>
               <a
@@ -71,18 +93,31 @@ const Navigation = () => {
           <div className="md:hidden border-t border-border bg-background">
             <div className="px-2 pt-2 pb-3 space-y-1">
               {navigation.map((item) => (
-                <Link
-                  key={item.name}
-                  to={item.href}
-                  className={`block px-3 py-2 text-base font-medium transition-colors hover:text-primary hover:bg-accent ${
-                    isActive(item.href)
-                      ? "text-primary bg-accent"
-                      : "text-foreground"
-                  }`}
-                  onClick={() => setIsOpen(false)}
-                >
-                  {item.name}
-                </Link>
+                item.href.startsWith("#") ? (
+                  <button
+                    key={item.name}
+                    onClick={() => {
+                      handleNavClick(item.href);
+                      setIsOpen(false);
+                    }}
+                    className="block w-full text-left px-3 py-2 text-base font-medium transition-colors hover:text-primary hover:bg-accent text-foreground"
+                  >
+                    {item.name}
+                  </button>
+                ) : (
+                  <Link
+                    key={item.name}
+                    to={item.href}
+                    className={`block px-3 py-2 text-base font-medium transition-colors hover:text-primary hover:bg-accent ${
+                      isActive(item.href)
+                        ? "text-primary bg-accent"
+                        : "text-foreground"
+                    }`}
+                    onClick={() => setIsOpen(false)}
+                  >
+                    {item.name}
+                  </Link>
+                )
               ))}
               <div className="px-3 py-2">
                 <Button variant="default" size="sm" className="w-full" asChild>
