@@ -27,10 +27,10 @@ const HomePage = () => {
             </h1>
             <div className="w-32 h-1.5 bg-gradient-turquoise mx-auto mb-10 rounded-full shadow-lg"></div>
             <p className="text-heading text-foreground/90 mb-6 font-medium">
-              Limpieza y Mantenimiento Profesional
+              
             </p>
             <p className="text-body text-muted-foreground mb-8">
-              en Ciutadella de Menorca y alrededores
+              Limpieza y Mantenimiento Profesional en Ciutadella de Menorca y alrededores
             </p>
             <p className="text-body text-muted-foreground mb-8 text-center max-w-2xl mx-auto">
               Servicios de limpieza profesional en Menorca. Confianza, calidad y atención personalizada para tu hogar o negocio.
