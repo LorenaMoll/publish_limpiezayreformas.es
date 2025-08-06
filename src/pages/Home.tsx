@@ -23,7 +23,7 @@ const HomePage = () => {
         <div className="relative z-10 text-center py-20 px-4 max-w-6xl mx-auto animate-fade-in">
           <div className="mb-12">
             <h1 className="text-hero font-bold text-foreground leading-tight drop-shadow-sm mb-8">
-              Lorena Moll
+              Limpieza Ciutadella
             </h1>
             <div className="w-32 h-1.5 bg-gradient-turquoise mx-auto mb-10 rounded-full shadow-lg"></div>
             <p className="text-heading text-foreground/90 mb-6 font-medium">
@@ -38,7 +38,7 @@ const HomePage = () => {
           </div>
           
           {/* Subtitle Tags */}
-          <div className="flex flex-wrap justify-center gap-6 text-body font-medium mb-16">
+          <div className="flex flex-wrap justify-center gap-6 text-body mb-16">
             <span className="bg-white/80 backdrop-blur-sm text-primary px-6 py-3 rounded-full shadow-lg border border-primary/20">
               Oficinas
             </span>
