@@ -32,18 +32,6 @@ const HomePage = () => {
             <p className="text-xl md:text-2xl text-muted-foreground mb-8">
               en Ciutadella de Menorca y alrededores
             </p>
-            
-            {/* New Logo Section */}
-            <div className="flex flex-col items-center mb-8">
-              <p className="text-lg md:text-xl text-muted-foreground mb-6 text-center max-w-2xl">
-                Servicios de limpieza profesional en Menorca. Confianza, calidad y atención personalizada para tu hogar o negocio.
-              </p>
-              <img 
-                src="/lovable-uploads/0f4c5005-2f58-4862-823e-a471b1b44f70.png" 
-                alt="Lorena Moll Cleaning Services - Profesional Logo" 
-                className="w-16 h-16 md:w-20 md:h-20 object-contain drop-shadow-lg"
-              />
-            </div>
           </div>
           
           {/* Subtitle Tags */}

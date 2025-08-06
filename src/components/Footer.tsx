@@ -8,9 +8,13 @@ const Footer = () => {
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
           {/* Company Info */}
           <div>
-            <div className="flex items-center space-x-2 mb-4">
-              <Sparkles className="h-6 w-6" />
-              <span className="text-xl font-bold">Limpiezas Lorena</span>
+            <div className="flex items-center space-x-3 mb-4">
+              <img 
+                src="/lovable-uploads/0f4c5005-2f58-4862-823e-a471b1b44f70.png" 
+                alt="Lorena Moll Cleaning Services Logo" 
+                className="h-8 w-8 object-contain"
+              />
+              <span className="text-xl font-bold">Lorena Moll</span>
             </div>
             <p className="text-primary-foreground/80 mb-4">
               Servicios de limpieza profesional en Menorca. Confianza, calidad y atención personalizada para tu hogar o negocio.
