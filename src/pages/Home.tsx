@@ -42,10 +42,10 @@ const HomePage = () => {
             <span className="bg-white/80 backdrop-blur-sm text-primary px-6 py-3 rounded-full shadow-lg border border-primary/20">
               Oficinas
             </span>
-            <span className="bg-white/80 backdrop-blur-sm text-secondary px-6 py-3 rounded-full shadow-lg border border-secondary/20">
+            <span className="bg-white/80 backdrop-blur-sm text-primary px-6 py-3 rounded-full shadow-lg border border-secondary/20">
               Comunidades
             </span>
-            <span className="bg-white/80 backdrop-blur-sm text-accent px-6 py-3 rounded-full shadow-lg border border-accent/20">
+            <span className="bg-white/80 backdrop-blur-sm text-primary px-6 py-3 rounded-full shadow-lg border border-accent/20">
               Hogares Privados
             </span>
           </div>
