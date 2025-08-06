@@ -89,7 +89,7 @@ const HomePage = () => {
             </p>
           </div>
           
-          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-10 mb-20">
+          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-10 mb-20">
             <div className="text-center p-10 rounded-3xl bg-white shadow-xl border border-border/20 hover:shadow-2xl transition-all duration-500 hover:-translate-y-2">
               <div className="w-20 h-20 bg-gradient-to-br from-primary/20 to-primary/10 rounded-3xl flex items-center justify-center mx-auto mb-6">
                 <Building2 className="h-10 w-10 text-primary" />
