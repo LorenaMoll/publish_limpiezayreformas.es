@@ -117,10 +117,7 @@ const HomePage = () => {
             <div className="text-center p-10 rounded-3xl bg-white shadow-xl border border-border/20 hover:shadow-2xl transition-all duration-500 hover:-translate-y-2">
               <div className="w-20 h-20 bg-gradient-to-br from-turquoise/20 to-turquoise/10 rounded-3xl flex items-center justify-center mx-auto mb-6">
                 <Hotel className="h-10 w-10 text-turquoise" />
-              </div>
-              <h3 className="text-heading font-semibold mb-4">Aparthoteles</h3>
-              <p className="text-muted-foreground text-body leading-relaxed">Limpieza especializada para apartamentos turísticos y alojamientos</p>
-            </div>
+              
           </div>
 
           {/* WhatsApp Button */}
