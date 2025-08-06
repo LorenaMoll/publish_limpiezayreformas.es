@@ -37,7 +37,7 @@ const Navigation = () => {
               alt="Lorena Moll Cleaning Services Logo" 
               className="h-10 w-10 object-contain"
             />
-            <span className="text-xl font-bold text-primary">Lorena Moll</span>
+            <span className="text-xl font-bold text-primary">Limpieza Ciutadella</span>
           </Link>
 
           {/* Desktop navigation */}
