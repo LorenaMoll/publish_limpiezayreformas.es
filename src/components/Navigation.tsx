@@ -33,9 +33,9 @@ const Navigation = () => {
         <div className="flex justify-between items-center h-16">
           <Link to="/" className="flex items-center space-x-3">
             <img 
-              src="/lovable-uploads/26d2edcf-25f3-4433-9d7f-56d3eb1b5ce7.png" 
+              src="/lovable-uploads/0f4c5005-2f58-4862-823e-a471b1b44f70.png" 
               alt="Lorena Moll Cleaning Services Logo" 
-              className="h-8 w-8 object-contain"
+              className="h-10 w-10 object-contain"
             />
             <span className="text-xl font-bold text-primary">Lorena Moll</span>
           </Link>

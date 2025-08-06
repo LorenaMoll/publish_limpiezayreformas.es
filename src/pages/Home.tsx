@@ -22,16 +22,9 @@ const HomePage = () => {
         
         <div className="relative z-10 text-center py-20 px-4 max-w-6xl mx-auto animate-fade-in">
           <div className="mb-12">
-            <div className="flex flex-col md:flex-row items-center justify-center gap-8 mb-8">
-              <h1 className="font-display text-6xl md:text-8xl font-bold text-foreground leading-tight drop-shadow-sm">
-                Lorena Moll
-              </h1>
-              <img 
-                src="/lovable-uploads/26d2edcf-25f3-4433-9d7f-56d3eb1b5ce7.png" 
-                alt="Lorena Moll Cleaning Services Logo" 
-                className="w-20 h-20 md:w-24 md:h-24 object-contain drop-shadow-lg flex-shrink-0"
-              />
-            </div>
+            <h1 className="font-display text-6xl md:text-8xl font-bold text-foreground leading-tight drop-shadow-sm mb-8">
+              Lorena Moll
+            </h1>
             <div className="w-32 h-1.5 bg-gradient-turquoise mx-auto mb-10 rounded-full shadow-lg"></div>
             <p className="text-2xl md:text-3xl text-foreground/90 mb-6 font-light">
               Limpieza y Mantenimiento Profesional
@@ -39,6 +32,18 @@ const HomePage = () => {
             <p className="text-xl md:text-2xl text-muted-foreground mb-8">
               en Ciutadella de Menorca y alrededores
             </p>
+            
+            {/* New Logo Section */}
+            <div className="flex flex-col items-center mb-8">
+              <p className="text-lg md:text-xl text-muted-foreground mb-6 text-center max-w-2xl">
+                Servicios de limpieza profesional en Menorca. Confianza, calidad y atención personalizada para tu hogar o negocio.
+              </p>
+              <img 
+                src="/lovable-uploads/0f4c5005-2f58-4862-823e-a471b1b44f70.png" 
+                alt="Lorena Moll Cleaning Services - Profesional Logo" 
+                className="w-16 h-16 md:w-20 md:h-20 object-contain drop-shadow-lg"
+              />
+            </div>
           </div>
           
           {/* Subtitle Tags */}
