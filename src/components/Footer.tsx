@@ -14,7 +14,7 @@ const Footer = () => {
                 alt="Lorena Moll Cleaning Services Logo" 
                 className="h-8 w-8 object-contain"
               />
-              <span className="text-xl font-bold">Lorena Moll</span>
+              <span className="text-xl font-bold">Limpieza Ciutadella</span>
             </div>
             <p className="text-primary-foreground/80 mb-4">
               Servicios de limpieza profesional en Menorca. Confianza, calidad y atención personalizada para tu hogar o negocio.
