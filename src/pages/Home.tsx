@@ -1,4 +1,4 @@
-import { MessageCircle, Sparkles, CheckCircle, Clock, Building2, Home, Users } from "lucide-react";
+import { MessageCircle, Sparkles, CheckCircle, Clock, Building2, Home, Users, Hotel } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import cleaningHeroBg from "@/assets/cleaning-hero-bg.jpg";
 
@@ -93,7 +93,7 @@ const HomePage = () => {
             </p>
           </div>
           
-          <div className="grid md:grid-cols-3 gap-10 mb-20">
+          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-10 mb-20">
             <div className="text-center p-10 rounded-3xl bg-white shadow-xl border border-border/20 hover:shadow-2xl transition-all duration-500 hover:-translate-y-2">
               <div className="w-20 h-20 bg-gradient-to-br from-primary/20 to-primary/10 rounded-3xl flex items-center justify-center mx-auto mb-6">
                 <Building2 className="h-10 w-10 text-primary" />
@@ -116,6 +116,14 @@ const HomePage = () => {
               </div>
               <h3 className="text-2xl font-display font-semibold mb-4">Hogares Privados</h3>
               <p className="text-muted-foreground text-lg leading-relaxed">Servicios de limpieza regular o puntual para residencias</p>
+            </div>
+            
+            <div className="text-center p-10 rounded-3xl bg-white shadow-xl border border-border/20 hover:shadow-2xl transition-all duration-500 hover:-translate-y-2">
+              <div className="w-20 h-20 bg-gradient-to-br from-turquoise/20 to-turquoise/10 rounded-3xl flex items-center justify-center mx-auto mb-6">
+                <Hotel className="h-10 w-10 text-turquoise" />
+              </div>
+              <h3 className="text-2xl font-display font-semibold mb-4">Aparthoteles</h3>
+              <p className="text-muted-foreground text-lg leading-relaxed">Limpieza especializada para apartamentos turísticos y alojamientos</p>
             </div>
           </div>
 
