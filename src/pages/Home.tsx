@@ -22,7 +22,7 @@ const HomePage = () => {
         
         <div className="relative z-10 text-center py-20 px-4 max-w-6xl mx-auto animate-fade-in">
           <div className="mb-12">
-            <h1 className="text-hero font-bold text-foreground leading-tight drop-shadow-sm mb-8">
+            <h1 className="text-4xl font-bold text-foreground leading-tight drop-shadow-sm mb-8">
               Limpieza Ciutadella
             </h1>
             <div className="w-32 h-1.5 bg-gradient-turquoise mx-auto mb-10 rounded-full shadow-lg"></div>
