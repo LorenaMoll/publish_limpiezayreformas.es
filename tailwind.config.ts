@@ -20,7 +20,11 @@ export default {
 		extend: {
 			fontFamily: {
 				'sans': ['Inter', 'system-ui', 'sans-serif'],
-				'display': ['Playfair Display', 'serif'],
+			},
+			fontSize: {
+				'body': ['1.125rem', { lineHeight: '1.7' }],     // 18px - Main text
+				'heading': ['2rem', { lineHeight: '1.3' }],      // 32px - Headings  
+				'hero': ['3rem', { lineHeight: '1.2' }],         // 48px - Hero titles
 			},
 			colors: {
 				border: 'hsl(var(--border))',
