@@ -32,6 +32,9 @@ const HomePage = () => {
             <p className="text-xl md:text-2xl text-muted-foreground mb-8">
               en Ciutadella de Menorca y alrededores
             </p>
+            <p className="text-lg md:text-xl text-muted-foreground mb-8 text-center max-w-2xl mx-auto">
+              Servicios de limpieza profesional en Menorca. Confianza, calidad y atención personalizada para tu hogar o negocio.
+            </p>
           </div>
           
           {/* Subtitle Tags */}
